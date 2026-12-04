@@ -22,3 +22,21 @@ On the first run, omit the ledger arguments. Save the output's decoded `momentum
 Supply `outcomes` indexed by signal ID, then by `"4"` or `"8"`. Each observation has an ISO `date`, `close`, `source`, `spx_return`, and optionally `matched_baseline_return`, all returns expressed as percentages. Use the first session on or after the calendar anniversary and build the baseline from a point-in-time screen of stocks at a 52-week high in a top-20 group on the same signal date. Match the price adjustment basis and observation windows. Missing baselines remain unavailable. Comparisons below 30 observations are flagged. Overlapping windows and repeat tickers can reduce the effective sample size.
 
 The CLI scores verdict-date returns. A separate fill-based study is required to measure trade returns and stop-outs. The existing frozen CAN SLIM V2 validation protocol remains the reference for its own shadow sample.
+
+## Quarterly earnings evidence experiment
+
+The offline experiment compares proposed evidence checks against the Lab's existing prerequisite for recomputing C: both quarterly EPS and sales growth are present. It evaluates support for the numbers independently of whether the numbers pass C. A candidate can check that the snapshot has a source, dates that were knowable as of the snapshot, a recent fiscal period, and matching reported values. These checks use supplied evidence and do not authenticate a filing.
+
+From the repository root, run the 10-trial example:
+
+```sh
+examples=research/canslim_lab/autoresearch_examples
+python research/canslim_lab/autoresearch.py \
+  --development "$examples/development.json" \
+  --holdout "$examples/holdout.json" \
+  --proposals "$examples/proposals.json" > /tmp/canslim-autoresearch-results.json
+```
+
+The runner records every hypothesis and decision, the false accepts and false rejects, and SHA-256 hashes for the inputs. A proposal replaces the incumbent only if it accepts fewer unsupported claims and rejects no more supported claims than the baseline. The selected proposal and baseline are then compared on the holdout. A tie keeps the incumbent. The runner does not apply the winner to screening.
+
+The bundled cases are hand-labeled synthetic examples. For a research run, label dated snapshots against original filings. Give the proposing agent only the development cases and ask it to submit up to 10 JSON proposals in the example format. Keep the holdout outside the agent's workspace, freeze the evaluator and both datasets before tuning, then run the frozen proposal list with the holdout. Once holdout results are disclosed, use a fresh holdout for another round. Review coverage across reporting schedules before adopting any fixed age cutoff.

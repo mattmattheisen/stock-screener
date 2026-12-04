@@ -1,0 +1,52 @@
+[
+  {
+    "max_age_days": 180,
+    "match_values": false,
+    "hypothesis": "Require a named source and coherent point-in-time dates"
+  },
+  {
+    "max_age_days": 180,
+    "match_values": true,
+    "hypothesis": "Reject claims with values that disagree with the supplied evidence"
+  },
+  {
+    "max_age_days": 150,
+    "match_values": true,
+    "hypothesis": "Exclude older fiscal periods"
+  },
+  {
+    "max_age_days": 135,
+    "match_values": true,
+    "hypothesis": "Check a narrower window for stale reports"
+  },
+  {
+    "max_age_days": 120,
+    "match_values": true,
+    "hypothesis": "Test whether four months covers valid reporting delays"
+  },
+  {
+    "max_age_days": 90,
+    "match_values": true,
+    "hypothesis": "Test a conventional quarter-length limit"
+  },
+  {
+    "max_age_days": 105,
+    "match_values": true,
+    "hypothesis": "Allow a short grace period past one quarter"
+  },
+  {
+    "max_age_days": 150,
+    "match_values": false,
+    "hypothesis": "Isolate the contribution of freshness without matching values"
+  },
+  {
+    "max_age_days": 135,
+    "match_values": false,
+    "hypothesis": "Measure the effect of the tighter date limit alone"
+  },
+  {
+    "max_age_days": 210,
+    "match_values": true,
+    "hypothesis": "Give late reporters more time while requiring matching figures"
+  }
+]
