@@ -1,0 +1,114 @@
+[
+  {
+    "id": "hold-valid-recent",
+    "supported": true,
+    "as_of": "2026-12-01",
+    "stock": {
+      "eps_growth": 28,
+      "sales_growth": 22,
+      "quarterly_evidence": {
+        "source": "Synthetic filing",
+        "period_end": "2026-09-30",
+        "published_on": "2026-10-22",
+        "eps_growth": 28,
+        "sales_growth": 22
+      }
+    }
+  },
+  {
+    "id": "hold-valid-delayed",
+    "supported": true,
+    "as_of": "2026-12-01",
+    "stock": {
+      "eps_growth": 30,
+      "sales_growth": 22,
+      "quarterly_evidence": {
+        "source": "Synthetic filing",
+        "period_end": "2026-07-31",
+        "published_on": "2026-09-16",
+        "eps_growth": 30,
+        "sales_growth": 22
+      }
+    }
+  },
+  {
+    "id": "hold-stale",
+    "supported": false,
+    "as_of": "2026-12-01",
+    "stock": {
+      "eps_growth": 30,
+      "sales_growth": 22,
+      "quarterly_evidence": {
+        "source": "Synthetic filing",
+        "period_end": "2026-06-30",
+        "published_on": "2026-08-03",
+        "eps_growth": 30,
+        "sales_growth": 22
+      }
+    }
+  },
+  {
+    "id": "hold-no-source",
+    "supported": false,
+    "as_of": "2026-12-01",
+    "stock": {
+      "eps_growth": 30,
+      "sales_growth": 22,
+      "quarterly_evidence": {
+        "source": null,
+        "period_end": "2026-09-30",
+        "published_on": "2026-11-01",
+        "eps_growth": 30,
+        "sales_growth": 22
+      }
+    }
+  },
+  {
+    "id": "hold-published-before-period-end",
+    "supported": false,
+    "as_of": "2026-12-01",
+    "stock": {
+      "eps_growth": 30,
+      "sales_growth": 22,
+      "quarterly_evidence": {
+        "source": "Synthetic filing",
+        "period_end": "2026-09-30",
+        "published_on": "2026-09-29",
+        "eps_growth": 30,
+        "sales_growth": 22
+      }
+    }
+  },
+  {
+    "id": "hold-mismatch",
+    "supported": false,
+    "as_of": "2026-12-01",
+    "stock": {
+      "eps_growth": 30,
+      "sales_growth": 22,
+      "quarterly_evidence": {
+        "source": "Synthetic filing",
+        "period_end": "2026-09-30",
+        "published_on": "2026-11-04",
+        "eps_growth": 31,
+        "sales_growth": 22
+      }
+    }
+  },
+  {
+    "id": "hold-missing-eps",
+    "supported": false,
+    "as_of": "2026-12-01",
+    "stock": {
+      "eps_growth": null,
+      "sales_growth": 22,
+      "quarterly_evidence": {
+        "source": "Synthetic filing",
+        "period_end": "2026-09-30",
+        "published_on": "2026-11-01",
+        "eps_growth": 30,
+        "sales_growth": 22
+      }
+    }
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "dev-valid-recent",
+    "supported": true,
+    "as_of": "2026-09-10",
+    "stock": {
+      "eps_growth": 30,
+      "sales_growth": 22,
+      "quarterly_evidence": {
+        "source": "Synthetic filing",
+        "period_end": "2026-06-30",
+        "published_on": "2026-07-22",
+        "eps_growth": 30,
+        "sales_growth": 22
+      }
+    }
+  },
+  {
+    "id": "dev-valid-delayed",
+    "supported": true,
+    "as_of": "2026-09-10",
+    "stock": {
+      "eps_growth": 30,
+      "sales_growth": 22,
+      "quarterly_evidence": {
+        "source": "Synthetic filing",
+        "period_end": "2026-04-30",
+        "published_on": "2026-06-15",
+        "eps_growth": 30,
+        "sales_growth": 22
+      }
+    }
+  },
+  {
+    "id": "dev-stale",
+    "supported": false,
+    "as_of": "2026-09-10",
+    "stock": {
+      "eps_growth": 30,
+      "sales_growth": 22,
+      "quarterly_evidence": {
+        "source": "Synthetic filing",
+        "period_end": "2026-03-31",
+        "published_on": "2026-05-12",
+        "eps_growth": 30,
+        "sales_growth": 22
+      }
+    }
+  },
+  {
+    "id": "dev-no-source",
+    "supported": false,
+    "as_of": "2026-09-10",
+    "stock": {
+      "eps_growth": 30,
+      "sales_growth": 22,
+      "quarterly_evidence": {
+        "source": " ",
+        "period_end": "2026-06-30",
+        "published_on": "2026-08-01",
+        "eps_growth": 30,
+        "sales_growth": 22
+      }
+    }
+  },
+  {
+    "id": "dev-lookahead",
+    "supported": false,
+    "as_of": "2026-09-10",
+    "stock": {
+      "eps_growth": 30,
+      "sales_growth": 22,
+      "quarterly_evidence": {
+        "source": "Synthetic filing",
+        "period_end": "2026-06-30",
+        "published_on": "2026-09-11",
+        "eps_growth": 30,
+        "sales_growth": 22
+      }
+    }
+  },
+  {
+    "id": "dev-mismatch",
+    "supported": false,
+    "as_of": "2026-09-10",
+    "stock": {
+      "eps_growth": 30,
+      "sales_growth": 22,
+      "quarterly_evidence": {
+        "source": "Synthetic filing",
+        "period_end": "2026-06-30",
+        "published_on": "2026-07-22",
+        "eps_growth": 29,
+        "sales_growth": 22
+      }
+    }
+  },
+  {
+    "id": "dev-missing-sales",
+    "supported": false,
+    "as_of": "2026-09-10",
+    "stock": {
+      "eps_growth": 30,
+      "sales_growth": null,
+      "quarterly_evidence": {
+        "source": "Synthetic filing",
+        "period_end": "2026-06-30",
+        "published_on": "2026-08-01",
+        "eps_growth": 30,
+        "sales_growth": 22
+      }
+    }
+  }
+]
