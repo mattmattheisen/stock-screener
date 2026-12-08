@@ -133,26 +133,3 @@ Only after the evidence gate passes:
 5. deprecate V1 only after a separate explicit decision.
 
 This protocol intentionally favors a small, falsifiable migration over a wholesale rewrite.
-
-## Market regime HMM research
-
-From `backend`, run the two-state Gaussian HMM against a CSV of consecutive
-completed trading sessions with `date` and an adjusted benchmark `close`.
-Optionally provide comparable point-in-time `breadth` as a fraction from
-0 to 1 and the existing `market_state` label for comparison.
-
-```sh
-python -m pip install 'statsmodels>=0.14,<0.15'
-python -m scripts.run_canslim_market_hmm market_history.csv \
-  --train-through 2020-12-31 --output /tmp/canslim-market-hmm.csv
-```
-
-The features are the negative 20-session log return, 20-session realized
-volatility and, if supplied, weak breadth. The HMM fits on the training
-block and exports filtered probabilities for the holdout. Probabilities
-dated at the close are available for decisions from the following session.
-
-Compare this market context with the existing M rules, keeping candidate
-selection and exit rules fixed. Use point-in-time setup and outcome
-history to compare breakout failures and drawdown across forward splits
-before considering any change to alerts or exposure rules.

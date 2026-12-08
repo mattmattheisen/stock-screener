@@ -1,0 +1,11 @@
+{
+  "module": "scripts.run_canslim_market_hmm",
+  "version": "0.1.0-research",
+  "status": "awaiting_approval",
+  "specification": "../../CANSLIM_HMM_SPECIFICATION.md",
+  "baseline_commit": "039379ce6d8654276c7dff7e7749918ff4ecaa5c",
+  "decision_role": "M_market_direction_research_only",
+  "seed": 1729,
+  "restarts_per_candidate_fit": 10,
+  "walk_forward_run": null
+}
