@@ -1,11 +1,18 @@
 {
   "module": "scripts.run_canslim_market_hmm",
   "version": "0.1.0-research",
-  "status": "awaiting_approval",
+  "status": "approved_descriptive",
   "specification": "../../CANSLIM_HMM_SPECIFICATION.md",
   "baseline_commit": "039379ce6d8654276c7dff7e7749918ff4ecaa5c",
   "decision_role": "M_market_direction_research_only",
   "seed": 1729,
   "restarts_per_candidate_fit": 10,
-  "walk_forward_run": null
+  "input": {
+    "series": "FRED SP500",
+    "start": "2016-12-08",
+    "end": "2026-12-07",
+    "filename": "FRED_SP500_2016-12-08_to_2026-12-07.csv",
+    "sha256": "8ea8250f028414c88cfef91c571d5373d4440c939fda75179a868e8d86069262"
+  },
+  "exposure": "entire_evaluation_window_previously_reviewed_exploratory_exposure"
 }

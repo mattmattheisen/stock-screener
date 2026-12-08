@@ -1,0 +1,376 @@
+{
+  "dependencies": {
+    "exchange-calendars": "4.11.3",
+    "hmmlearn": "0.3.3",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "evaluation_end": "2026-12-07",
+  "evaluation_start": "2020-01-10",
+  "flag_share_of_all_sessions": 0.6077188940092166,
+  "flag_share_of_known_sessions": 0.6077188940092166,
+  "known_to_known_flag_transitions": 39,
+  "metadata": {
+    "baseline_commit": "039379ce6d8654276c7dff7e7749918ff4ecaa5c",
+    "decision_role": "M_market_direction_research_only",
+    "exposure": "entire_evaluation_window_previously_reviewed_exploratory_exposure",
+    "input": {
+      "end": "2026-12-07",
+      "filename": "FRED_SP500_2016-12-08_to_2026-12-07.csv",
+      "series": "FRED SP500",
+      "sha256": "8ea8250f028414c88cfef91c571d5373d4440c939fda75179a868e8d86069262",
+      "start": "2016-12-08"
+    },
+    "module": "scripts.run_canslim_market_hmm",
+    "restarts_per_candidate_fit": 10,
+    "seed": 1729,
+    "specification": "../../CANSLIM_HMM_SPECIFICATION.md",
+    "status": "approved_descriptive",
+    "version": "0.1.0-research"
+  },
+  "off": 681,
+  "on": 1055,
+  "refits": [
+    {
+      "date": "2020-01-10",
+      "winning_log_likelihood": -981.7447755273116
+    },
+    {
+      "date": "2020-02-03",
+      "winning_log_likelihood": -999.5262047450303
+    },
+    {
+      "date": "2020-03-02",
+      "winning_log_likelihood": -1028.6455469209277
+    },
+    {
+      "date": "2020-04-01",
+      "winning_log_likelihood": -541.6558449618367
+    },
+    {
+      "date": "2020-05-01",
+      "winning_log_likelihood": -406.2748446089933
+    },
+    {
+      "date": "2020-06-01",
+      "winning_log_likelihood": -466.81872120280815
+    },
+    {
+      "date": "2020-07-01",
+      "winning_log_likelihood": -530.5136464060637
+    },
+    {
+      "date": "2020-08-03",
+      "winning_log_likelihood": -582.4920081794138
+    },
+    {
+      "date": "2020-09-01",
+      "winning_log_likelihood": -637.535771017828
+    },
+    {
+      "date": "2020-10-01",
+      "winning_log_likelihood": -681.46535372123
+    },
+    {
+      "date": "2020-11-02",
+      "winning_log_likelihood": -723.2759789252531
+    },
+    {
+      "date": "2020-12-01",
+      "winning_log_likelihood": -763.2641112145299
+    },
+    {
+      "date": "2021-01-04",
+      "winning_log_likelihood": -798.5194498308908
+    },
+    {
+      "date": "2021-02-01",
+      "winning_log_likelihood": -827.1155980140295
+    },
+    {
+      "date": "2021-03-01",
+      "winning_log_likelihood": -867.5964909062372
+    },
+    {
+      "date": "2021-04-01",
+      "winning_log_likelihood": -911.3446143148439
+    },
+    {
+      "date": "2021-05-03",
+      "winning_log_likelihood": -964.7219859672921
+    },
+    {
+      "date": "2021-06-01",
+      "winning_log_likelihood": -1003.1792729592163
+    },
+    {
+      "date": "2021-07-01",
+      "winning_log_likelihood": -1024.2217369942598
+    },
+    {
+      "date": "2021-08-02",
+      "winning_log_likelihood": -1037.3021481775868
+    },
+    {
+      "date": "2021-09-01",
+      "winning_log_likelihood": -1049.5744883053171
+    },
+    {
+      "date": "2021-10-01",
+      "winning_log_likelihood": -1082.1027714960253
+    },
+    {
+      "date": "2021-11-01",
+      "winning_log_likelihood": -1132.2854351088981
+    },
+    {
+      "date": "2021-12-01",
+      "winning_log_likelihood": -1161.5515791617954
+    },
+    {
+      "date": "2022-01-03",
+      "winning_log_likelihood": -1205.958254278298
+    },
+    {
+      "date": "2022-02-01",
+      "winning_log_likelihood": -1249.4474749046065
+    },
+    {
+      "date": "2022-03-01",
+      "winning_log_likelihood": -1281.3198657266705
+    },
+    {
+      "date": "2022-04-01",
+      "winning_log_likelihood": -1328.5614964117856
+    },
+    {
+      "date": "2022-05-02",
+      "winning_log_likelihood": -1368.9626691048368
+    },
+    {
+      "date": "2022-06-01",
+      "winning_log_likelihood": -1425.4328390972983
+    },
+    {
+      "date": "2022-07-01",
+      "winning_log_likelihood": -1493.2712945586354
+    },
+    {
+      "date": "2022-08-01",
+      "winning_log_likelihood": -1539.315425712617
+    },
+    {
+      "date": "2022-09-01",
+      "winning_log_likelihood": -1593.760838855402
+    },
+    {
+      "date": "2022-10-03",
+      "winning_log_likelihood": -1630.8972976261045
+    },
+    {
+      "date": "2022-11-01",
+      "winning_log_likelihood": -1682.6051582160103
+    },
+    {
+      "date": "2022-12-01",
+      "winning_log_likelihood": -1737.3573046076367
+    },
+    {
+      "date": "2023-01-03",
+      "winning_log_likelihood": -1779.787079885898
+    },
+    {
+      "date": "2023-02-01",
+      "winning_log_likelihood": -1824.1101589380523
+    },
+    {
+      "date": "2023-03-01",
+      "winning_log_likelihood": -1870.6924498327733
+    },
+    {
+      "date": "2023-04-03",
+      "winning_log_likelihood": -1920.5528866688785
+    },
+    {
+      "date": "2023-05-01",
+      "winning_log_likelihood": -1960.305778757318
+    },
+    {
+      "date": "2023-06-01",
+      "winning_log_likelihood": -2022.6144905658664
+    },
+    {
+      "date": "2023-07-03",
+      "winning_log_likelihood": -2055.934539980283
+    },
+    {
+      "date": "2023-08-01",
+      "winning_log_likelihood": -2062.755093335555
+    },
+    {
+      "date": "2023-09-01",
+      "winning_log_likelihood": -2118.3551475688605
+    },
+    {
+      "date": "2023-10-02",
+      "winning_log_likelihood": -2167.578209715751
+    },
+    {
+      "date": "2023-11-01",
+      "winning_log_likelihood": -2229.9274926671183
+    },
+    {
+      "date": "2023-12-01",
+      "winning_log_likelihood": -2290.6874532350066
+    },
+    {
+      "date": "2024-01-02",
+      "winning_log_likelihood": -2308.0059578008327
+    },
+    {
+      "date": "2024-02-01",
+      "winning_log_likelihood": -2317.5866937186765
+    },
+    {
+      "date": "2024-03-01",
+      "winning_log_likelihood": -2351.21017563729
+    },
+    {
+      "date": "2024-04-01",
+      "winning_log_likelihood": -2369.962918975865
+    },
+    {
+      "date": "2024-05-01",
+      "winning_log_likelihood": -2415.7604776847747
+    },
+    {
+      "date": "2024-06-03",
+      "winning_log_likelihood": -2454.1382120652383
+    },
+    {
+      "date": "2024-07-01",
+      "winning_log_likelihood": -2457.044056772744
+    },
+    {
+      "date": "2024-08-01",
+      "winning_log_likelihood": -2483.813012442611
+    },
+    {
+      "date": "2024-09-03",
+      "winning_log_likelihood": -2526.650026968667
+    },
+    {
+      "date": "2024-10-01",
+      "winning_log_likelihood": -2568.684499013628
+    },
+    {
+      "date": "2024-11-01",
+      "winning_log_likelihood": -2585.5652852169833
+    },
+    {
+      "date": "2024-12-02",
+      "winning_log_likelihood": -2631.806273048667
+    },
+    {
+      "date": "2025-01-02",
+      "winning_log_likelihood": -2666.0422127636457
+    },
+    {
+      "date": "2025-02-03",
+      "winning_log_likelihood": -2702.0941686246415
+    },
+    {
+      "date": "2025-03-03",
+      "winning_log_likelihood": -2744.0137541865147
+    },
+    {
+      "date": "2025-04-01",
+      "winning_log_likelihood": -2785.6627550206335
+    },
+    {
+      "date": "2025-05-01",
+      "winning_log_likelihood": -2778.5682684743892
+    },
+    {
+      "date": "2025-06-02",
+      "winning_log_likelihood": -2825.686691752153
+    },
+    {
+      "date": "2025-07-01",
+      "winning_log_likelihood": -2859.5165530992685
+    },
+    {
+      "date": "2025-08-01",
+      "winning_log_likelihood": -2872.0400930777687
+    },
+    {
+      "date": "2025-09-02",
+      "winning_log_likelihood": -2888.9156507967255
+    },
+    {
+      "date": "2025-10-01",
+      "winning_log_likelihood": -2894.310145626284
+    },
+    {
+      "date": "2025-11-03",
+      "winning_log_likelihood": -2937.093170968917
+    },
+    {
+      "date": "2025-12-01",
+      "winning_log_likelihood": -2975.5990122917915
+    },
+    {
+      "date": "2026-01-02",
+      "winning_log_likelihood": -3007.1496371384064
+    },
+    {
+      "date": "2026-02-02",
+      "winning_log_likelihood": -3022.613036044495
+    },
+    {
+      "date": "2026-03-02",
+      "winning_log_likelihood": -3063.193561198573
+    },
+    {
+      "date": "2026-04-01",
+      "winning_log_likelihood": -3109.4049989590526
+    },
+    {
+      "date": "2026-05-01",
+      "winning_log_likelihood": -3160.383972097818
+    },
+    {
+      "date": "2026-06-01",
+      "winning_log_likelihood": -3202.6274007312695
+    },
+    {
+      "date": "2026-07-01",
+      "winning_log_likelihood": -3237.0211551954167
+    },
+    {
+      "date": "2026-08-03",
+      "winning_log_likelihood": -3277.844875658175
+    },
+    {
+      "date": "2026-09-01",
+      "winning_log_likelihood": -3319.096612001861
+    },
+    {
+      "date": "2026-10-01",
+      "winning_log_likelihood": -3359.370884922547
+    },
+    {
+      "date": "2026-11-02",
+      "winning_log_likelihood": -3383.579989792156
+    },
+    {
+      "date": "2026-12-01",
+      "winning_log_likelihood": -3436.1617934278606
+    }
+  ],
+  "sessions": 1736,
+  "unknown": 0,
+  "warmup_end": "2020-01-09"
+}
